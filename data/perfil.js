@@ -115,9 +115,9 @@ WF.perfil = {
     { nombre: "Proyectos didácticos", tipo: "Educativo", d: "Programación, bases de datos, redes, web y seguridad, con consigna, código y actividad.", estado: "Publicado", u: "proyectos.html?tipo=educativo" },
     { nombre: "Semáforo con Arduino", tipo: "Robótica", d: "Primer proyecto de programación física: LEDs, pines y funciones.", estado: "En desarrollo", u: "proyecto.html?id=semaforo-arduino" },
     { nombre: "Página de El Paisa Servicios Integrales", tipo: "Profesional", d: "Sitio web de mi emprendimiento técnico (electricidad, refrigeración, climatización y seguridad electrónica), con aplicaciones de gestión.", estado: "En uso", u: "https://sebastian5016.github.io/ELPAISA/" },
-    // PENDIENTE de datos de Sebastián (no inventar): se muestran cuando tengan descripción.
-    // { nombre: "Billetera modo rata", tipo: "", d: "", estado: "", u: "" },
-    // { nombre: "Tercer Tiempo 2024", tipo: "", d: "", estado: "", u: "" },
+    { nombre: "Modo Rata — billetera personal", tipo: "Desarrollo propio", d: "App web instalable para ordenar gastos en Argentina: cuotas repartidas mes a mes, ahorros en dólares con la cotización del día, gastos fijos con aviso, lectura de tickets por foto y una mascota que acompaña. Sin cuentas: los datos quedan en el teléfono y funciona sin internet.", estado: "Versión alpha", u: "https://mi-plata-alpha.vercel.app" },
+    { nombre: "Tercer Tiempo 2024", tipo: "Sitio web", d: "Sitio que construí para talleres de estimulación cognitiva y socialización para adultos mayores: propuesta, beneficios, sedes con mapa, inscripción que arma el mensaje de WhatsApp y un juego de memoria en el navegador.", estado: "Publicado", u: "https://tercertiempo2024.com.ar" },
+    // PENDIENTE: proyecto con Python y Arduino (a definir por Sebastián; no inventar).
     // { nombre: "Proyecto con Python y Arduino", tipo: "Robótica", d: "", estado: "", u: "" },
   ],
 
