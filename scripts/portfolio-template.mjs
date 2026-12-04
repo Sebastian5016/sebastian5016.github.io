@@ -196,7 +196,7 @@ export function render(WF, root) {
       </div>
     </article>
     <h3 class="others__t" data-rv>Otros proyectos</h3>
-    <ul class="others">${P.otros.map((o) => { const inner = `<span class="others__type">${esc(o.tipo)}</span><span class="others__main"><strong>${esc(o.nombre)}</strong><span>${esc(o.d)}</span></span><span class="state${/desarrollo|curso/i.test(o.estado) ? " state--dev" : ""}">${esc(o.estado)}</span>`; return o.u ? `<li data-rv><a href="${esc(o.u)}"${ext(o.u)}>${inner}${icon(/^https?:/.test(o.u) ? "out" : "arrow", "others__go")}</a></li>` : `<li data-rv><div class="others__static">${inner}</div></li>`; }).join("")}</ul>
+    <ul class="others">${P.otros.map((o) => { const inner = `<span class="others__type">${esc(o.tipo)}</span><span class="others__main"><strong>${esc(o.nombre)}</strong><span>${esc(o.d)}</span></span><span class="state${/desarrollo|curso|diseño|alpha/i.test(o.estado) ? " state--dev" : ""}">${esc(o.estado)}</span>`; return o.u ? `<li data-rv><a href="${esc(o.u)}"${ext(o.u)}>${inner}${icon(/^https?:/.test(o.u) ? "out" : "arrow", "others__go")}</a></li>` : `<li data-rv><div class="others__static">${inner}</div></li>`; }).join("")}</ul>
   </div>
 </section>`;
 

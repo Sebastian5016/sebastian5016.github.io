@@ -117,7 +117,8 @@ WF.perfil = {
     { nombre: "Página de El Paisa Servicios Integrales", tipo: "Profesional", d: "Sitio web de mi emprendimiento técnico (electricidad, refrigeración, climatización y seguridad electrónica), con aplicaciones de gestión.", estado: "En uso", u: "https://sebastian5016.github.io/ELPAISA/" },
     { nombre: "Modo Rata — billetera personal", tipo: "Desarrollo propio", d: "App web instalable para ordenar gastos en Argentina: cuotas repartidas mes a mes, ahorros en dólares con la cotización del día, gastos fijos con aviso, lectura de tickets por foto y una mascota que acompaña. Sin cuentas: los datos quedan en el teléfono y funciona sin internet.", estado: "Versión alpha", u: "https://mi-plata-alpha.vercel.app" },
     { nombre: "Tercer Tiempo 2024", tipo: "Sitio web", d: "Sitio que construí para talleres de estimulación cognitiva y socialización para adultos mayores: propuesta, beneficios, sedes con mapa, inscripción que arma el mensaje de WhatsApp y un juego de memoria en el navegador.", estado: "Publicado", u: "https://tercertiempo2024.com.ar" },
-    // PENDIENTE: proyecto con Python y Arduino (a definir por Sebastián; no inventar).
+    // Proyecto PLANIFICADO (elegido 2026-12-04): todavía no está construido. No agregar capturas, links ni resultados hasta que exista.
+    { nombre: "Estación meteorológica escolar — Python + Arduino", tipo: "Robótica · Propuesta", d: "Proyecto planificado, todavía no construido. Arduino mide temperatura, humedad, presión y luz con sensores (DHT22, BMP280 y LDR) y envía las lecturas por USB; un programa en Python las guarda en una base SQLite, arma gráficos con matplotlib y exporta CSV. En clase, los estudiantes analizarían datos reales de su escuela: promedios, tendencias y comparación con el pronóstico.", estado: "En diseño" },
     // { nombre: "Proyecto con Python y Arduino", tipo: "Robótica", d: "", estado: "", u: "" },
   ],
 
