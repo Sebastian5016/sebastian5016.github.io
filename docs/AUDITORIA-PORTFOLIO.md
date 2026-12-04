@@ -24,14 +24,8 @@ Fecha: 26/11/2026 · Fuente de contenido: proyecto actual + CV (PDF) + tecnolog�
 | **Rendimiento** | Datos y scripts innecesarios; efectos globales (aurora, halo) que esta página no necesita. |
 | **Contacto** | Sin correo ni canal directo configurado: el formulario no puede enviar. ⚠ Pendiente del propietario. |
 
-## Información profesional conservada (verificada)
-Ministerio de Justicia PBA 2000–2026 (instrucción, coordinación y conducción de equipos; retirado) ·
-Coordinador de Educación 2021–2026 · Instructor de personal, Sección Cinotecnia, SPB 2017–2021 ·
-El Paisa Servicios Integrales 2012–actualidad · TecnoMayores 2026–actualidad ·
-Docente NTICx (EES N.º 38, ES N.º 178) y Lenguajes Tecnológicos (EEST N.º 10) ·
-TS Análisis y Programación de Aplicaciones (ISFDyT N.º 46, 2026, en trámite) · Diplomatura en Ciberseguridad (UNNE, 2024) ·
-Técnico en Refrigeración Industrial (UTN, 2014) · TS Seguridad Institucional (2009) · Tramo pedagógico (en curso) ·
-DGCyE Listado 108 A 2027 · Inglés B1.
+## Información profesional conservada
+La trayectoria laboral detallada y el CV ya no se publican (decisión de 2026-12-04): se entregan a pedido por WhatsApp. Formación y docencia actual: ver `data/perfil.js`.
 
 ## Decisiones
 1. `portfolio.html` pasa a ser **la** presentación profesional, en una sola página con relato propio.

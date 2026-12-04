@@ -45,7 +45,7 @@ export function loadData(root) {
 }
 
 // [id o URL, texto]. Las URL (con ".html") salen a la plataforma educativa.
-export const NAV = [["perfil", "Perfil"], ["docencia", "Docencia"], ["areas", "Áreas"], ["proyectos", "Proyectos"], ["experiencia", "Experiencia"], ["formacion", "Formación"], ["materiales.html", "Recursos"], ["contacto", "Contacto"]];
+export const NAV = [["perfil", "Perfil"], ["docencia", "Docencia"], ["areas", "Áreas"], ["proyectos", "Proyectos"], ["formacion", "Formación"], ["materiales.html", "Recursos"], ["contacto", "Contacto"]];
 
 /** Teléfono legible a partir del formato internacional (5491165631842 → 11 6563-1842). */
 export const phone = (wa) => { const d = String(wa || "").replace(/^549?/, ""); return d.length === 10 ? `${d.slice(0, 2)} ${d.slice(2, 6)}-${d.slice(6)}` : d; };
@@ -53,11 +53,11 @@ export const phone = (wa) => { const d = String(wa || "").replace(/^549?/, ""); 
 
 export function render(WF, root) {
   const P = WF.perfil, S = WF.sitio, c = S.contacto, r = S.redes;
-  const cvOk = existsSync(join(root, P.cv));
-  const cvKb = cvOk ? Math.round(statSync(join(root, P.cv)).size / 1024) : 0;
-  const cvBtn = (cls = "b b--main") => (cvOk ? `<a class="${cls}" href="${esc(P.cv)}" download>Descargar CV ${icon("down")}</a>` : "");
   const mailto = c.email ? `mailto:${c.email}?subject=${encodeURIComponent("Contacto desde su portfolio docente")}` : "";
   const wa = r.whatsapp ? `https://wa.me/${r.whatsapp}?text=${encodeURIComponent("Hola Sebastián, te escribo por tu portfolio docente.")}` : "";
+  // El CV no se publica: se pide por WhatsApp y Sebastián decide si lo envía.
+  const waCv = r.whatsapp ? `https://wa.me/${r.whatsapp}?text=${encodeURIComponent(P.cvPedido.mensaje)}` : "";
+  const cvBtn = (cls = "b b--main", t = "Pedir CV") => (waCv ? `<a class="${cls}" href="${esc(waCv)}"${ext(waCv)}>${t} ${icon("wa")}<span class="sr-only">${/WhatsApp/.test(t) ? "" : " por WhatsApp"} (se abre en una ventana nueva)</span></a>` : "");
   const link = (l, cls = "lnk") => `<a class="${cls}" href="${esc(l.u)}"${ext(l.u)}>${esc(l.t)} ${icon(/^https?:/.test(l.u) ? "out" : "arrow")}</a>`;
   const navHref = (id) => (id.includes(".html") ? id : `#${id}`);
   const spy = (id) => (id.includes(".html") ? "" : ` data-spy="${id}"`);
@@ -196,20 +196,11 @@ export function render(WF, root) {
       </div>
     </article>
     <h3 class="others__t" data-rv>Otros proyectos</h3>
-    <ul class="others">${P.otros.map((o) => `<li data-rv><a href="${esc(o.u)}"${ext(o.u)}><span class="others__type">${esc(o.tipo)}</span><span class="others__main"><strong>${esc(o.nombre)}</strong><span>${esc(o.d)}</span></span><span class="state${/desarrollo|curso/i.test(o.estado) ? " state--dev" : ""}">${esc(o.estado)}</span>${icon(/^https?:/.test(o.u) ? "out" : "arrow", "others__go")}</a></li>`).join("")}</ul>
+    <ul class="others">${P.otros.map((o) => { const inner = `<span class="others__type">${esc(o.tipo)}</span><span class="others__main"><strong>${esc(o.nombre)}</strong><span>${esc(o.d)}</span></span><span class="state${/desarrollo|curso/i.test(o.estado) ? " state--dev" : ""}">${esc(o.estado)}</span>`; return o.u ? `<li data-rv><a href="${esc(o.u)}"${ext(o.u)}>${inner}${icon(/^https?:/.test(o.u) ? "out" : "arrow", "others__go")}</a></li>` : `<li data-rv><div class="others__static">${inner}</div></li>`; }).join("")}</ul>
   </div>
 </section>`;
 
-  /* 5 · Experiencia y formación */
-  const experiencia = `
-<section class="sec" id="experiencia" aria-labelledby="exp-t">
-  <div class="wrap">
-    ${head("Experiencia", "exp-t", "Experiencia profesional que también forma parte de mi manera de enseñar")}
-    <p class="path__title" data-rv>${esc(P.etapasTitulo)}</p>
-    <ol class="path" data-rv aria-label="Evolución profesional">${P.etapas.map((e) => `<li>${esc(e)}</li>`).join("")}</ol>
-    <ol class="exp-list">${P.experiencia.map((e) => `<li class="exp" data-rv><span class="exp__time">${esc(e.periodo)}</span><div><h3>${esc(e.cargo)}</h3><p class="exp__place">${esc(e.lugar)}</p></div>${e.aporta ? `<p class="exp__gives"><span>Aporta hoy</span>${esc(e.aporta)}</p>` : `<p class="exp__gives exp__gives--now"><span>Hoy</span>Ver «Dónde enseño hoy»</p>`}</li>`).join("")}</ol>
-  </div>
-</section>`;
+  /* 5 · Formación */
 
   const formacion = `
 <section class="sec sec--tint" id="formacion" aria-labelledby="form-t">
@@ -238,14 +229,13 @@ export function render(WF, root) {
   const cv = `
 <section class="sec" id="cv" aria-labelledby="cv-t">
   <div class="wrap">
-    <div class="cv" data-rv>
-      ${cvOk ? `<a class="cv__thumb" href="${esc(P.cv)}" download aria-label="Descargar CV en PDF"><img src="assets/img/cv-thumb.jpg" alt="Vista previa de la primera página del CV" width="420" height="594" loading="lazy" decoding="async"></a>` : ""}
+    <div class="cv cv--pedido" data-rv>
       <div>
         <p class="kicker">CV</p>
-        <h2 class="h2" id="cv-t">Mi CV</h2>
-        <p class="intro">Para conocer mi trayectoria profesional y formación completa, podés descargar mi CV.</p>
-        <div class="btns" style="margin-top:28px">${cvBtn()}</div>
-        ${cvOk ? `<p class="cv__meta">${icon("file")}${esc(P.nombre)} · PDF · ${cvKb} KB · 1 página A4</p>` : ""}
+        <h2 class="h2" id="cv-t">${esc(P.cvPedido.titulo)}</h2>
+        <p class="intro">${esc(P.cvPedido.texto)}</p>
+        <div class="btns" style="margin-top:28px">${cvBtn("b b--main", "Pedir CV por WhatsApp")}</div>
+        <p class="cv__meta">${icon("file")}${esc(P.cvPedido.nota)}</p>
       </div>
     </div>
   </div>
@@ -279,6 +269,6 @@ export function render(WF, root) {
   </div>
 </footer>`;
 
-  const html = header + `\n<main id="contenido">` + hero + perfil + aportes + docencia + areas + trabajo + proyectos + experiencia + formacion + tecnologias + cv + contacto + `\n</main>` + footer;
-  return { html, missingDirect: !c.email && !wa, cvOk };
+  const html = header + `\n<main id="contenido">` + hero + perfil + aportes + docencia + areas + trabajo + proyectos + formacion + tecnologias + cv + contacto + `\n</main>` + footer;
+  return { html, missingDirect: !c.email && !wa };
 }

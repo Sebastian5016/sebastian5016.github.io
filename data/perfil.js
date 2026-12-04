@@ -1,9 +1,11 @@
 /* ==========================================================================
-   PERFIL PROFESIONAL — fuente única del portfolio (portfolio.html) y del CV
-   público en PDF (descargas/cv/).
+   PERFIL PROFESIONAL — fuente única del portfolio (portfolio.html).
    Jerarquía: 1 quién soy y qué hago · 2 qué aporto · 3 cómo enseño ·
-   4 qué hago realmente (evidencias y proyectos) · 5 experiencia y formación ·
+   4 qué hago realmente (evidencias y proyectos) · 5 formación ·
    6 tecnologías.
+   PRIVACIDAD: la trayectoria laboral detallada y el CV NO se publican (decisión de
+   Sebastián, 2026-12-04). Se entregan a pedido por WhatsApp. No agregar acá
+   cargos, instituciones ni fechas laborales: este repositorio es público.
    REGLA: solo información real (CV de W. S. Fernández y datos indicados por él).
    Las escuelas actuales aparecen UNA sola vez (Dónde enseño hoy).
    ========================================================================== */
@@ -17,7 +19,13 @@ WF.perfil = {
   ubicacion: "Ramos Mejía, La Matanza · Buenos Aires",
   foto: "assets/img/walter.jpg",
   fotoAlt: "Retrato de Sebastián Fernández, sonriendo, con camisa celeste y suéter oscuro.",
-  cv: "descargas/cv/CV-Walter-Sebastian-Fernandez.pdf",
+  // CV y trayectoria completa: solo a pedido, por WhatsApp (data/sitio.js → redes.whatsapp).
+  cvPedido: {
+    titulo: "CV y trayectoria completa",
+    texto: "Para más información (CV o trayectoria completa), escribime por WhatsApp y te la envío.",
+    nota: "No publico mi CV: lo comparto a pedido, con mi autorización.",
+    mensaje: "Hola Sebastián, vi tu portfolio docente y quería pedirte tu CV.",
+  },
 
   // Una trayectoria diferente (bloque editorial, sin estadísticas)
   lema: "Gestión, técnica y aula: tres experiencias que normalmente no conviven en un mismo perfil docente.",
@@ -26,7 +34,7 @@ WF.perfil = {
   // Quién soy
   quienSoy: [
     "Soy profesor de Informática y Tecnología. Llegué al aula después de más de 25 años de trabajo en coordinación, capacitación y conducción de equipos, y de formarme como Técnico Superior en Análisis y Programación.",
-    "Esa combinación es mi forma de enseñar: conocimiento técnico real, experiencia con personas y una mirada pedagógica que hoy sigo formando en el tramo pedagógico de nivel superior.",
+    "Esa combinación es mi forma de enseñar: conocimiento técnico real, experiencia con personas y una mirada pedagógica en formación constante. Completé el tramo pedagógico de nivel superior y hoy curso la Licenciatura en Educación en la Universidad FASTA.",
   ],
   escuelas: [
     { escuela: "EES N.º 38", lugar: "Villa Madero", materia: "NTICx", cursos: "4.º 1.ª y 4.º 2.ª" },
@@ -102,33 +110,28 @@ WF.perfil = {
     enlaces: [{ t: "Ver la plataforma", u: "index.html" }, { t: "Código", u: "https://github.com/Sebastian5016/sebastian5016.github.io" }],
   },
   otros: [
+    { nombre: "Sistema de Asistencias — ISFDyT N.º 46", tipo: "Gestión educativa", d: "Aplicación web para tomar asistencia por comisión y materia, con roles (dirección, preceptoría, docentes), justificación de faltas con certificado, alumnos en riesgo, informes en PDF/CSV e importación desde Excel. Estuvo en funcionamiento. ASP.NET Core, Blazor y SQLite.", estado: "Funcional" },
     { nombre: "TecnoMayores — «Tecnología a tu ritmo»", tipo: "Educativo", d: "Programa propio de inclusión digital para adultos mayores: celular, WhatsApp, trámites y seguridad.", estado: "En curso", u: "proyecto.html?id=tecnomayores" },
     { nombre: "Proyectos didácticos", tipo: "Educativo", d: "Programación, bases de datos, redes, web y seguridad, con consigna, código y actividad.", estado: "Publicado", u: "proyectos.html?tipo=educativo" },
     { nombre: "Semáforo con Arduino", tipo: "Robótica", d: "Primer proyecto de programación física: LEDs, pines y funciones.", estado: "En desarrollo", u: "proyecto.html?id=semaforo-arduino" },
-    { nombre: "El Paisa Servicios Integrales", tipo: "Profesional", d: "Sitio web y aplicaciones de gestión para mi emprendimiento, desde 2012.", estado: "En uso", u: "https://sebastian5016.github.io/ELPAISA/" },
+    { nombre: "Página de El Paisa Servicios Integrales", tipo: "Profesional", d: "Sitio web de mi emprendimiento técnico (electricidad, refrigeración, climatización y seguridad electrónica), con aplicaciones de gestión.", estado: "En uso", u: "https://sebastian5016.github.io/ELPAISA/" },
+    // PENDIENTE de datos de Sebastián (no inventar): se muestran cuando tengan descripción.
+    // { nombre: "Billetera modo rata", tipo: "", d: "", estado: "", u: "" },
+    // { nombre: "Tercer Tiempo 2024", tipo: "", d: "", estado: "", u: "" },
+    // { nombre: "Proyecto con Python y Arduino", tipo: "Robótica", d: "", estado: "", u: "" },
   ],
 
-  // Experiencia: evolución
-  etapasTitulo: "Cada etapa agregó algo que hoy llevo al aula.",
-  etapas: ["Experiencia profesional", "Liderazgo", "Formación", "Tecnología", "Coordinación educativa", "Docencia"],
-  experiencia: [
-    { periodo: "Actualidad", cargo: "Profesor de NTICx y Lenguajes Tecnológicos", lugar: "Escuelas secundarias de La Matanza", aporta: "" },
-    { periodo: "2026 – actualidad", cargo: "Creador y docente — TecnoMayores", lugar: "Inclusión digital para adultos mayores", aporta: "Enseñanza adaptada a cada ritmo" },
-    { periodo: "2021 – 2026", cargo: "Coordinador de Educación", lugar: "Ministerio de Justicia de la Provincia de Buenos Aires", aporta: "Acompañamiento de trayectorias y articulación con escuelas" },
-    { periodo: "2017 – 2021", cargo: "Instructor de personal", lugar: "Servicio Penitenciario Bonaerense", aporta: "Capacitación y formación de personas" },
-    { periodo: "2012 – actualidad", cargo: "Titular — El Paisa Servicios Integrales", lugar: "Desarrollo web y aplicaciones de gestión", aporta: "Tecnología aplicada a problemas reales" },
-    { periodo: "2000 – 2026", cargo: "Ministerio de Justicia de la Provincia de Buenos Aires", lugar: "Instrucción, coordinación y conducción de equipos · Retirado", aporta: "Liderazgo, organización y toma de decisiones" },
-  ],
 
   // Formación (estado explícito)
   formacion: [
-    { grupo: "Formación docente", t: "Tramo pedagógico de nivel superior", i: "", a: "", estado: "en curso" },
-    { grupo: "Formación superior", t: "Técnico Superior en Análisis y Programación de Aplicaciones", i: "ISFDyT N.º 46, Ramos Mejía", a: "2026", estado: "en trámite", destacado: true },
+    { grupo: "Formación universitaria", t: "Licenciatura en Educación", i: "Universidad FASTA (UFASTA)", a: "", estado: "en curso" },
+    { grupo: "Formación superior", t: "Técnico Superior en Análisis y Programación de Aplicaciones", i: "ISFDyT N.º 46, Ramos Mejía", a: "2026", estado: "obtenido", destacado: true },
+    { grupo: "Formación docente", t: "Tramo pedagógico de nivel superior", i: "", a: "", estado: "completo" },
     { grupo: "Formación tecnológica", t: "Diplomatura en Ciberseguridad", i: "Universidad Nacional del Nordeste (UNNE)", a: "2024", estado: "certificado" },
     { grupo: "Formación superior", t: "Técnico Superior en Seguridad Institucional", i: "", a: "2009", estado: "obtenido" },
     { grupo: "Formación técnica", t: "Técnico en Refrigeración Industrial", i: "Universidad Tecnológica Nacional (UTN)", a: "2014", estado: "obtenido" },
   ],
-  estadosFormacion: { "obtenido": "Título obtenido", "certificado": "Certificación obtenida", "en trámite": "Título en trámite", "en curso": "En curso" },
+  estadosFormacion: { "obtenido": "Título obtenido", "certificado": "Certificación obtenida", "en trámite": "Título en trámite", "completo": "Completo", "en curso": "En curso" },
   credenciales: [{ t: "Inscripción docente DGCyE", d: "Listado 108 A 2027" }],
   idiomas: [{ t: "Español", n: "Nativo" }, { t: "Inglés", n: "Intermedio (B1)" }],
 
