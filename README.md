@@ -10,7 +10,7 @@ Sitio estático (HTML + CSS + JavaScript, sin frameworks): se publica gratis en 
 | Sección | Para quién | Qué hace |
 |---|---|---|
 | Inicio | Todos | Doble entrada: instituciones / estudiantes |
-| **Portfolio** (`portfolio.html`) | Directivos, RRHH, colegas | Presentación profesional de una página: perfil, trayectoria, tecnología, proyectos, docencia, formación y contacto. Se genera estática desde `data/perfil.js` |
+| **Portfolio** (`portfolio.html`) | Directivos, RRHH, colegas | Presentación profesional de una página: perfil, docencia, proyectos, formación, tecnología y contacto. El CV no se publica: se pide por WhatsApp. Se genera estática desde `data/perfil.js` |
 | Proyectos | Todos | Fichas de 12 bloques con código, demo, actividad y descargas |
 | Programación | Estudiantes | 9 lenguajes: conceptos, ejemplos, ejercicios, desafíos |
 | Materiales | Estudiantes, docentes | Biblioteca con 6 filtros y URL compartible |
@@ -37,7 +37,6 @@ Ver **[docs/GUIA-CONTENIDOS.md](docs/GUIA-CONTENIDOS.md)**. Arquitectura complet
 ```bash
 node scripts/build.mjs        # apuntes + manifiesto de descargas + páginas + sitemap
 node scripts/build-pdfs.mjs   # regenera los PDF de los apuntes
-node scripts/build-cv.mjs     # regenera el CV público en PDF (sin DNI ni domicilio) desde data/perfil.js
 ```
 
 ## Estructura

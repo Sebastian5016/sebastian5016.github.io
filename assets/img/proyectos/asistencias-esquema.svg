@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Inter,system-ui,sans-serif" font-size="13">
+<rect width="640" height="400" fill="#0C0818"/>
+<rect x="40" y="40" width="560" height="320" rx="14" fill="#17112B" stroke="#3A3258"/>
+<rect x="40" y="40" width="150" height="320" rx="14" fill="#110C20"/><rect x="176" y="40" width="14" height="320" fill="#110C20"/>
+<text x="62" y="78" fill="#F4F1FC" font-weight="700">Asistencias</text>
+<g fill="#8C85AE"><text x="62" y="118">Tomar asistencia</text><text x="62" y="148">Justificaciones</text><text x="62" y="178">Informes</text><text x="62" y="208">Alumnos</text><text x="62" y="238">Comisiones</text></g>
+<rect x="52" y="102" width="126" height="24" rx="6" fill="#7357FF" opacity=".25"/>
+<text x="214" y="80" fill="#F4F1FC" font-weight="700" font-size="15">Comisión · fecha</text>
+<g font-size="12">
+<g fill="#BBB4D8"><text x="214" y="122">Alumno/a 1</text><text x="214" y="160">Alumno/a 2</text><text x="214" y="198">Alumno/a 3</text><text x="214" y="236">Alumno/a 4</text></g>
+<g><rect x="380" y="108" width="62" height="22" rx="11" fill="#4BE39A" opacity=".2"/><text x="411" y="123" fill="#4BE39A" text-anchor="middle">Presente</text>
+<rect x="380" y="146" width="62" height="22" rx="11" fill="#FF6B8A" opacity=".2"/><text x="411" y="161" fill="#FF8FA6" text-anchor="middle">Ausente</text>
+<rect x="380" y="184" width="62" height="22" rx="11" fill="#FFB84D" opacity=".2"/><text x="411" y="199" fill="#FFB84D" text-anchor="middle">Tarde</text>
+<rect x="380" y="222" width="80" height="22" rx="11" fill="#2CC9EA" opacity=".2"/><text x="420" y="237" fill="#8DE6F7" text-anchor="middle">Justificada</text></g>
+</g>
+<g stroke="#3A3258"><path d="M214 136H576M214 174H576M214 212H576M214 250H576"/></g>
+<rect x="214" y="280" width="110" height="34" rx="8" fill="#7357FF"/><text x="269" y="302" fill="#fff" text-anchor="middle" font-weight="700">Guardar</text>
+<rect x="336" y="280" width="120" height="34" rx="8" fill="none" stroke="#3A3258"/><text x="396" y="302" fill="#BBB4D8" text-anchor="middle">Informe PDF/CSV</text>
+<text x="600" y="388" fill="#8C85AE" font-size="11" text-anchor="end">Esquema ilustrativo · no es una captura</text>
+</svg>

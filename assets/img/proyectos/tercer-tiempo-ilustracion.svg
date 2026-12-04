@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Inter,system-ui,sans-serif" font-size="13">
+<rect width="640" height="400" fill="#0C0818"/>
+<rect x="40" y="36" width="560" height="330" rx="14" fill="#17112B" stroke="#3A3258"/>
+<rect x="40" y="36" width="560" height="34" rx="14" fill="#110C20"/><rect x="40" y="56" width="560" height="14" fill="#110C20"/>
+<g fill="#3A3258"><circle cx="62" cy="53" r="5"/><circle cx="78" cy="53" r="5"/><circle cx="94" cy="53" r="5"/></g>
+<text x="320" y="57" fill="#8C85AE" text-anchor="middle" font-size="11">tercertiempo2024.com.ar</text>
+<text x="70" y="120" fill="#F4F1FC" font-weight="700" font-size="24">Entrenar la memoria,</text>
+<text x="70" y="152" fill="#A796FF" font-weight="700" font-size="24">en buena compañía</text>
+<text x="70" y="182" fill="#BBB4D8">Talleres para mayores de 60</text>
+<rect x="70" y="200" width="130" height="34" rx="17" fill="#7357FF"/><text x="135" y="222" fill="#fff" text-anchor="middle" font-weight="700">Quiero sumarme</text>
+<g fill="#110C20" stroke="#3A3258"><rect x="70" y="256" width="150" height="80" rx="10"/><rect x="232" y="256" width="150" height="80" rx="10"/></g>
+<text x="84" y="282" fill="#F4F1FC" font-weight="700">Sedes</text><text x="84" y="304" fill="#8C85AE" font-size="11">Floresta · Ramos Mejía</text><text x="84" y="320" fill="#8C85AE" font-size="11">San Justo</text>
+<text x="246" y="282" fill="#F4F1FC" font-weight="700">Inscripción</text><text x="246" y="304" fill="#8C85AE" font-size="11">Se envía por WhatsApp</text>
+<text x="490" y="112" fill="#F4F1FC" text-anchor="middle" font-weight="700">Encontrá los pares</text>
+<g><rect x="420" y="128" width="62" height="62" rx="10" fill="#7357FF"/><rect x="494" y="128" width="62" height="62" rx="10" fill="#2CC9EA" opacity=".85"/><rect x="420" y="202" width="62" height="62" rx="10" fill="#2CC9EA" opacity=".85"/><rect x="494" y="202" width="62" height="62" rx="10" fill="#3A3258"/><rect x="420" y="276" width="62" height="62" rx="10" fill="#3A3258"/><rect x="494" y="276" width="62" height="62" rx="10" fill="#7357FF"/></g>
+<g fill="#fff" font-size="26" text-anchor="middle"><text x="451" y="168">★</text><text x="525" y="168">●</text><text x="451" y="242">●</text><text x="525" y="316">★</text></g>
+<text x="600" y="388" fill="#8C85AE" font-size="11" text-anchor="end">Ilustración · ver el sitio real en el enlace</text>
+</svg>

@@ -262,7 +262,7 @@
   // area: perfil | aprender | proyectos | recursos   ·   mode: portfolio | aula
   const PAGES = {
     inicio: { t: "Inicio", href: "index.html", icon: "home" },
-    portfolio: { t: "Portfolio profesional", href: "portfolio.html", icon: "briefcase", d: "Trayectoria, experiencia y proyectos", area: "perfil" },
+    portfolio: { t: "Portfolio profesional", href: "portfolio.html", icon: "briefcase", d: "Perfil, formación y proyectos", area: "perfil" },
     blog: { t: "Blog", href: "blog.html", icon: "pen", d: "Ideas y experiencias docentes", area: "perfil" },
     articulo: { t: "Artículo", parent: "blog" },
     contacto: { t: "Contacto", href: "contacto.html", icon: "mail", d: "Propuestas y consultas", area: "perfil" },

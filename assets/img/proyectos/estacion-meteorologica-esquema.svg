@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="IBM Plex Mono,Menlo,Consolas,monospace" font-size="12">
+<rect width="640" height="400" fill="#0C0818"/>
+<g fill="#17112B" stroke="#9A93BC" stroke-dasharray="5 4">
+<rect x="30" y="60" width="120" height="44" rx="8"/><rect x="30" y="128" width="120" height="44" rx="8"/><rect x="30" y="196" width="120" height="44" rx="8"/></g>
+<g fill="#E9E4F8" text-anchor="middle"><text x="90" y="80" font-weight="700">DHT22</text><text x="90" y="96" fill="#8C85AE" font-size="10">temp · humedad</text>
+<text x="90" y="148" font-weight="700">BMP280</text><text x="90" y="164" fill="#8C85AE" font-size="10">presión</text>
+<text x="90" y="216" font-weight="700">LDR</text><text x="90" y="232" fill="#8C85AE" font-size="10">luz</text></g>
+<g stroke="#9A93BC" stroke-width="1.6" fill="none"><path d="M150 82H200V150H220M150 150H220M150 218H200V150"/></g>
+<rect x="220" y="110" width="130" height="80" rx="8" fill="#2CC9EA" opacity=".9"/><text x="285" y="146" fill="#0C0818" text-anchor="middle" font-weight="700">Arduino</text><text x="285" y="166" fill="#0C0818" text-anchor="middle" font-size="10">lee cada minuto</text>
+<path d="M350 150H410" stroke="#9A93BC" stroke-width="1.6"/><text x="380" y="140" fill="#8C85AE" text-anchor="middle" font-size="10">USB</text>
+<rect x="410" y="96" width="200" height="108" rx="8" fill="#E9E4F8"/><text x="510" y="122" fill="#0C0818" text-anchor="middle" font-weight="700">Python</text>
+<g fill="#17112B" font-size="11"><text x="426" y="146">pyserial → SQLite</text><text x="426" y="166">matplotlib → gráficos</text><text x="426" y="186">exportar CSV</text></g>
+<path d="M510 204V250" stroke="#9A93BC" stroke-width="1.6"/>
+<rect x="390" y="250" width="240" height="110" rx="8" fill="#17112B" stroke="#E9E4F8"/>
+<text x="404" y="272" fill="#E9E4F8" font-weight="700">En el aula</text>
+<polyline points="410,340 440,318 470,328 500,300 530,310 560,286 600,296" fill="none" stroke="#A796FF" stroke-width="2.5"/>
+<g stroke="#3A3258"><path d="M404 344H616"/></g>
+<text x="30" y="300" fill="#BBB4D8" font-size="13" font-family="Inter,system-ui,sans-serif">Promedios · tendencias ·</text>
+<text x="30" y="320" fill="#BBB4D8" font-size="13" font-family="Inter,system-ui,sans-serif">comparar con el pronóstico</text>
+<rect x="30" y="18" width="110" height="24" rx="12" fill="#FFB84D" opacity=".18"/><text x="85" y="34" fill="#FFB84D" text-anchor="middle" font-weight="700">EN DISEÑO</text>
+<text x="610" y="388" fill="#8C85AE" font-size="11" text-anchor="end">Esquema del proyecto planificado</text>
+</svg>
