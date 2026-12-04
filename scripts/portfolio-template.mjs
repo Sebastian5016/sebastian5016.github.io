@@ -196,7 +196,18 @@ export function render(WF, root) {
       </div>
     </article>
     <h3 class="others__t" data-rv>Otros proyectos</h3>
-    <ul class="others">${P.otros.map((o) => { const inner = `<span class="others__type">${esc(o.tipo)}</span><span class="others__main"><strong>${esc(o.nombre)}</strong><span>${esc(o.d)}</span></span><span class="state${/desarrollo|curso|diseño|alpha/i.test(o.estado) ? " state--dev" : ""}">${esc(o.estado)}</span>`; return o.u ? `<li data-rv><a href="${esc(o.u)}"${ext(o.u)}>${inner}${icon(/^https?:/.test(o.u) ? "out" : "arrow", "others__go")}</a></li>` : `<li data-rv><div class="others__static">${inner}</div></li>`; }).join("")}</ul>
+    <ul class="pcards">${P.otros.map((o) => {
+      const dev = /desarrollo|curso|diseño|alpha/i.test(o.estado);
+      return `<li class="pcard" data-rv>
+      <div class="pcard__img">${o.img ? `<img src="${esc(o.img)}" alt="${esc(o.imgAlt || "")}" width="640" height="400" loading="lazy" decoding="async">` : ""}${o.imgTipo ? `<span class="pcard__tag">${esc(o.imgTipo)}</span>` : ""}</div>
+      <div class="pcard__body">
+        <div class="pcard__meta"><span class="pcard__type">${esc(o.tipo)}</span><span class="state${dev ? " state--dev" : ""}">${esc(o.estado)}</span></div>
+        <h4 class="pcard__t">${esc(o.nombre)}</h4>
+        <p class="pcard__d">${esc(o.d)}</p>
+        ${o.tec ? `<p class="pcard__tec">${esc(o.tec)}</p>` : ""}
+        ${o.u ? `<a class="lnk pcard__go" href="${esc(o.u)}"${ext(o.u)}>${/^https?:/.test(o.u) ? "Ver el sitio" : "Ver el proyecto"} ${icon(/^https?:/.test(o.u) ? "out" : "arrow")}<span class="sr-only">: ${esc(o.nombre)}</span></a>` : `<p class="pcard__nolink">${dev ? "Sin enlace: todavía no está construido" : "Sin enlace público"}</p>`}
+      </div>
+    </li>`; }).join("")}</ul>
   </div>
 </section>`;
 
