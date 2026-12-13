@@ -33,7 +33,7 @@ WF.perfil = {
 
   // Quién soy
   quienSoy: [
-    "Soy profesor de Informática y Tecnología. Llegué al aula después de más de 25 años de trabajo en coordinación, capacitación y conducción de equipos, y de formarme como Técnico Superior en Análisis y Programación.",
+    "Soy profesor de Informática y Tecnología. Llegué al aula después de más de 25 años de trabajo en coordinación, capacitación y conducción de equipos, y de formarme como Analista Programador en Desarrollo de Aplicaciones.",
     "Esa combinación es mi forma de enseñar: conocimiento técnico real, experiencia con personas y una mirada pedagógica en formación constante. Completé el tramo pedagógico de nivel superior y hoy curso la Licenciatura en Educación en la Universidad FASTA.",
   ],
   escuelas: [
@@ -127,11 +127,14 @@ WF.perfil = {
   // Formación (estado explícito)
   formacion: [
     { grupo: "Formación universitaria", t: "Licenciatura en Educación", i: "Universidad FASTA (UFASTA)", a: "", estado: "en curso" },
-    { grupo: "Formación superior", t: "Técnico Superior en Análisis y Programación de Aplicaciones", i: "ISFDyT N.º 46, Ramos Mejía", a: "2026", estado: "obtenido", destacado: true },
+    { grupo: "Formación superior", t: "Analista Programador en Desarrollo de Aplicaciones", i: "ISFDyT N.º 46, Ramos Mejía · todas las materias aprobadas", a: "2026", estado: "en trámite", destacado: true },
     { grupo: "Formación docente", t: "Tramo pedagógico de nivel superior", i: "", a: "", estado: "completo" },
-    { grupo: "Formación tecnológica", t: "Diplomatura en Ciberseguridad", i: "Universidad Nacional del Nordeste (UNNE)", a: "2024", estado: "certificado" },
+    { grupo: "Formación tecnológica", t: "Programa de Formación en Ciberseguridad – Nivel Básico", i: "Universidad Nacional del Nordeste (UNNE) · curso virtual, 20 h", a: "2026", estado: "certificado" },
     { grupo: "Formación superior", t: "Técnico Superior en Seguridad Institucional", i: "", a: "2009", estado: "obtenido" },
     { grupo: "Formación técnica", t: "Técnico en Refrigeración Industrial", i: "Universidad Tecnológica Nacional (UTN)", a: "2014", estado: "obtenido" },
+    { grupo: "Formación complementaria", t: "CGSA Software y CGSA Security", i: "Hikvision", a: "", estado: "certificado" },
+    { grupo: "Formación complementaria", t: "Primeros Auxilios Psicológicos y Emocionales", i: "Facultad de Medicina, UNNE · 20 h", a: "2023", estado: "certificado" },
+    { grupo: "Formación complementaria", t: "Prevención del suicidio y conductas autolesivas", i: "Facultad de Medicina, UNNE · 20 h", a: "2023", estado: "certificado" },
   ],
   estadosFormacion: { "obtenido": "Título obtenido", "certificado": "Certificación obtenida", "en trámite": "Título en trámite", "completo": "Completo", "en curso": "En curso" },
   credenciales: [{ t: "Inscripción docente DGCyE", d: "Listado 108 A 2027" }],
